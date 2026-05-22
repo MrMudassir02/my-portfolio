@@ -1,0 +1,187 @@
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =======================
+   DESIGN TOKENS
+======================= */
+
+/* DARK MODE (DEFAULT) */
+:root {
+  --bg: #0d0d0d;
+  --surface: rgba(255, 255, 255, 0.03);
+  --surface-solid: #111111;
+  --border: rgba(255, 255, 255, 0.08);
+
+  --text: #ffffff;
+  --muted: #bfbfbf;
+
+  --accent: #00ff88;
+  --accent-hover: #00e676;
+
+  --glow: 0 0 24px rgba(0, 255, 136, 0.35);
+  --glow-strong: 0 0 32px rgba(0, 255, 136, 0.6);
+
+  --skill-bg: #1a1a1a;
+  --input-bg: #1a1a1a;
+  --nav-bg: rgba(13, 13, 13, 0.85);
+}
+
+/* LIGHT MODE */
+html.light {
+  --bg: #f0f4ff;
+  --surface: rgba(255, 255, 255, 0.7);
+  --surface-solid: #ffffff;
+  --border: rgba(0, 0, 0, 0.09);
+
+  --text: #0d0d0d;
+  --muted: #555555;
+
+  --accent: #0077ff;
+  --accent-hover: #005be6;
+
+  --glow: 0 0 24px rgba(0, 119, 255, 0.25);
+  --glow-strong: 0 0 32px rgba(0, 119, 255, 0.5);
+
+  --skill-bg: #eef2ff;
+  --input-bg: #f0f4ff;
+  --nav-bg: rgba(240, 244, 255, 0.88);
+}
+
+/* =======================
+   GLOBAL STYLES
+======================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Remove Vite default centering */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* =======================
+   UTILITY CLASSES
+======================= */
+
+.container-max {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* BUTTONS */
+.btn {
+  background: var(--accent);
+  color: #000;
+  font-weight: 600;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--glow);
+}
+
+/* GLASS CARDS */
+.glass-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 14px;
+  padding: 2.5rem;
+}
+
+/* NAVBAR GLASS */
+.nav-glass {
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ACCENT TEXT */
+.text-accent {
+  color: var(--accent);
+}
+
+/* HIGHLIGHT IN HERO */
+.highlight {
+  color: var(--accent);
+}
+
+/* MUTED TEXT */
+.text-muted {
+  color: var(--muted);
+}
+
+/* FADE IN ANIMATION */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* SECTION ALTERNATING BG */
+section:nth-of-type(even) {
+  background: var(--surface-solid) !important;
+}
+
+/* =======================
+   DEVICON COLORS
+======================= */
+.devicon-html5-plain { color: #e34f26; }
+.devicon-css3-plain { color: #1572b6; }
+.devicon-javascript-plain { color: #f7df1e; }
+.devicon-react-original { color: #61dafb; }
+.devicon-nextjs-plain { color: var(--text); }
+.devicon-git-plain { color: #f05032; }
+.devicon-github-original { color: var(--text); }
+.devicon-tailwindcss-plain { color: #06b6d4; }
+
+/* =======================
+   SCROLLBAR
+======================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 3px;
+}
