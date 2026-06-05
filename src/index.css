@@ -12,6 +12,8 @@
 /* DARK MODE (DEFAULT) */
 :root {
   --bg: #0d0d0d;
+  --hero-bg:linear-gradient(160deg, #0d0d0d 60%, #0a1a10);
+  --heading : #fffff; 
   --surface: rgba(255, 255, 255, 0.03);
   --surface-solid: #111111;
   --border: rgba(255, 255, 255, 0.08);
@@ -33,6 +35,8 @@
 /* LIGHT MODE */
 html.light {
   --bg: #f0f4ff;
+  --hero-bg: linear-gradient(160deg, #f0f4f0 60%, #e8f5ed);
+  --heading : #111111;
   --surface: rgba(255, 255, 255, 0.7);
   --surface-solid: #ffffff;
   --border: rgba(0, 0, 0, 0.09);

@@ -5,7 +5,7 @@ export default function Hero() {
     <section
       id="home"
       className="min-h-screen flex flex-col items-center justify-center text-center px-6 fade-in"
-      style={{ background: "linear-gradient(160deg, #0d0d0d 60%, #0a1a10)" }}
+      style={{ background: "var(--hero-bg)" }}
     >
       {/* Subtle glow blob behind the heading */}
       <div
@@ -26,7 +26,9 @@ export default function Hero() {
         Welcome to my portfolio
       </p>
 
-      <h1 className="text-4xl md:text-6xl font-bold leading-tight max-w-3xl">
+      <h1 className="text-4xl md:text-6xl font-bold leading-tight max-w-3xl"
+      style={{color:"var(--heading)"}}
+      >
         I build modern and user-friendly{" "}
         <span className="highlight">web experiences</span>
       </h1>
