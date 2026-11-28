@@ -1,16 +1,93 @@
-# React + Vite
+Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fast, responsive personal portfolio built with Next.js, React and Tailwind CSS. It showcases my projects and skills, supports light and dark themes, and includes a working contact form that sends email through a Next.js API route.
 
-Currently, two official plugins are available:
+Live demo: your-portfolio-url.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Features
+Responsive layout that works on mobile, tablet and desktop
+Light and dark mode with a theme toggle that remembers your choice
+Smooth scroll-reveal animations
+Sections for About, Skills, Projects and Contact
+Contact form backed by a server-side API route (/api/contact) that sends email via Gmail SMTP
+Scroll-to-top button and a sticky navigation bar
+Ready to deploy on Vercel
+Tech Stack
+Area	Tools
+Framework	Next.js 15 (App Router), React
+Styling	Tailwind CSS, PostCSS
+Backend	Next.js Route Handlers, Nodemailer
+Linting	ESLint
+Hosting	Vercel
+Featured Projects
+AI Sports E-commerce
+Aura of Shree
+Prestige Property CRM
+Project Structure
+portfolio-react/
+├── public/
+│   └── projects/            # Project preview images
+├── src/
+│   ├── app/
+│   │   ├── api/contact/     # Contact form API route
+│   │   ├── globals.css
+│   │   ├── layout.js
+│   │   └── page.js
+│   ├── components/          # Navbar, About, Skills, Projects, Contact, Footer, etc.
+│   └── hooks/
+│       └── useTheme.js      # Theme (light/dark) hook
+├── .env.example
+├── next.config.mjs
+├── tailwind.config.js
+└── package.json
+Getting Started
+Prerequisites
+Node.js 18.18 or later
+npm
+Installation
+bash
+# Clone the repository
+git clone https://github.com/MrMudassir02/portfolio-react.git
+cd portfolio-react
 
-## React Compiler
+# Install dependencies
+npm install
+Environment Variables
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Copy the example file and fill in your own values:
 
-## Expanding the ESLint configuration
+bash
+cp .env.example .env.local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The contact form sends email through Gmail, so you need a Gmail App Password (not your normal password). Create one at myaccount.google.com/apppasswords (2-Step Verification must be enabled). Use the variable names listed in .env.example.
+
+Never commit .env.local. It is already listed in .gitignore.
+
+Run the Development Server
+bash
+npm run dev
+
+Open http://localhost:3000 in your browser.
+
+Production Build
+bash
+npm run build
+npm start
+Deployment
+
+The easiest way to deploy is with Vercel:
+
+Import this repository into Vercel.
+Set the Framework Preset to Next.js.
+Add the same environment variables from .env.local under Settings → Environment Variables.
+Deploy.
+
+The contact form relies on a server-side API route, so static-only hosts such as GitHub Pages are not suitable.
+
+Contact
+
+Feel free to reach out through the contact form on the live site or connect with me on GitHub: @MrMudassir02.
+
+License
+
+This project is open source and available under the MIT License.Ï
