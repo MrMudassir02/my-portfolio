@@ -20,7 +20,7 @@ export default function About() {
             className="text-base md:text-lg leading-relaxed"
             style={{ color: "var(--muted)" }}
           >
-            I'm a passionate{" "}
+            I&apos;m a passionate{" "}
             <span style={{ color: "var(--accent)", fontWeight: 600 }}>
               Web Developer
             </span>{" "}

@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState, useEffect } from "react";
 import { useTheme } from "../hooks/useTheme";
 import { FaSun, FaMoon, FaBars, FaTimes } from "react-icons/fa";

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071412" />
+      <stop offset="100%" stop-color="#0d261d" />
+    </linearGradient>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff88" />
+      <stop offset="100%" stop-color="#00d4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)" />
+  <circle cx="650" cy="110" r="140" fill="#00ff88" opacity="0.08" />
+  <circle cx="150" cy="400" r="110" fill="#00d4ff" opacity="0.08" />
+  <rect x="60" y="55" width="680" height="390" rx="20" fill="#111917" stroke="#00ff88" stroke-opacity="0.28" stroke-width="2" />
+  <rect x="90" y="90" width="170" height="30" rx="15" fill="#00ff88" fill-opacity="0.16" />
+  <text x="175" y="110" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#00ff88" text-anchor="middle">AI SPORTS STORE</text>
+  <rect x="90" y="145" width="320" height="220" rx="14" fill="#172420" stroke="#ffffff" stroke-opacity="0.08" />
+  <circle cx="250" cy="240" r="64" fill="url(#accent1)" opacity="0.18" />
+  <path d="M210 250 L240 220 L270 245 L295 215" fill="none" stroke="#00ff88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="295" cy="215" r="7" fill="#00d4ff" />
+  <text x="250" y="330" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Smart Gear Finder</text>
+  <rect x="435" y="145" width="275" height="98" rx="12" fill="#172420" stroke="#ffffff" stroke-opacity="0.08" />
+  <text x="460" y="182" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#00ff88">AI Size &amp; Fit Match</text>
+  <text x="460" y="210" font-family="system-ui, sans-serif" font-size="13" fill="#b8c7c1">Personalized athletic recommendations</text>
+  <rect x="435" y="267" width="275" height="98" rx="12" fill="#172420" stroke="#ffffff" stroke-opacity="0.08" />
+  <text x="460" y="304" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#00d4ff">Instant Cart &amp; Checkout</text>
+  <text x="460" y="332" font-family="system-ui, sans-serif" font-size="13" fill="#b8c7c1">Next.js • AI Search • E-Commerce</text>
+</svg>

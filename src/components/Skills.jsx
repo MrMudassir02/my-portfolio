@@ -18,12 +18,6 @@ export default function Skills() {
       className="py-28 fade-in"
       style={{ color: "var(--text)" }}
     >
-      {/* Devicons CDN */}
-      <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-      />
-
       <div className="container-max text-center">
         <h2
           className="text-3xl md:text-4xl font-semibold mb-14"
