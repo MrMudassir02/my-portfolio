@@ -2,7 +2,7 @@ Portfolio
 
 A fast, responsive personal portfolio built with Next.js, React and Tailwind CSS. It showcases my projects and skills, supports light and dark themes, and includes a working contact form that sends email through a Next.js API route.
 
-Live demo: your-portfolio-url.vercel.app
+Live demo: https://portfolio-react-kappa-kohl.vercel.app/
 
 Features
 Responsive layout that works on mobile, tablet and desktop
